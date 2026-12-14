@@ -1,0 +1,244 @@
+{
+  "meta": {
+    "title": "My Hero Movie: un cartone animato con tuo figlio protagonista",
+    "description": "Trasforma il tuo bambino nell’eroe del suo cartone animato. Un film animato personalizzato, creato dalle tue foto e dalla tua storia."
+  },
+  "header": {
+    "adventures": "Avventure",
+    "how": "Come funziona",
+    "prices": "Prezzi",
+    "faq": "FAQ",
+    "cta": "Crea il film",
+    "language": "Scegli la lingua"
+  },
+  "hero": {
+    "title1": "Un cartone animato tutto del tuo bambino.",
+    "title2": "Con lui come eroe.",
+    "cta": "Crea il suo film",
+    "points": [
+      "Creato dalle tue foto e dalla tua storia",
+      "Un solo pagamento, nessun abbonamento",
+      "Ogni ordine è fatto da un adulto"
+    ],
+    "alt": "Tre piccoli eroi a cartoni con il mantello sopra una città",
+    "preview": "Anteprima gratuita",
+    "previewNote": "senza dettagli di pagamento"
+  },
+  "becomes": {
+    "title": "Le tue foto diventano eroi a cartoni.",
+    "photo": "la tua foto",
+    "alts": [
+      "Bambina a cartoni con mantello che vola sopra una città",
+      "Bambino a cartoni con mantello su una luna viola",
+      "Bambina a cartoni con mantello che nuota tra i pesci"
+    ]
+  },
+  "cinema": {
+    "title1": "Grande avventura.",
+    "title2": "Il tuo piccolo eroe.",
+    "soon": "Film di esempio in arrivo",
+    "alt": "Due piccoli eroi a cartoni su una luna"
+  },
+  "how": {
+    "eyebrow": "Come funziona",
+    "title": "Da una foto al suo film.",
+    "cta": "Scegli l’avventura",
+    "items": [
+      {
+        "title": "Scegli un’avventura",
+        "body": "Scegli la storia che il tuo bambino amerà di più."
+      },
+      {
+        "title": "Aggiungi una foto",
+        "body": "Basta una foto nitida del viso del tuo bambino."
+      },
+      {
+        "title": "Guardalo nel film",
+        "body": "Vedi l’anteprima con il tuo bambino protagonista prima di pagare."
+      }
+    ]
+  },
+  "adventures": {
+    "title": "Scegli la sua avventura.",
+    "ages": "1–10 anni",
+    "featured": "La nostra preferita",
+    "items": [
+      {
+        "tag": "Natale",
+        "title": "L’avventura di Natale",
+        "body": "Il tuo bambino sale sulla slitta e aiuta Babbo Natale a salvare la notte di Natale."
+      },
+      {
+        "tag": "Dinosauri",
+        "title": "L’avventura dei dinosauri",
+        "body": "Un viaggio indietro nel tempo: solo il tuo bambino può riportare a casa il cucciolo smarrito."
+      },
+      {
+        "tag": "Principesse e fate",
+        "title": "Il regno magico",
+        "body": "Un regno incantato aspetta di incoronare il tuo bambino come suo eroe."
+      },
+      {
+        "tag": "Pirati",
+        "title": "Caccia al tesoro dei pirati",
+        "body": "Si salpa: attraverso il mare in tempesta, seguendo la mappa fino al tesoro."
+      },
+      {
+        "tag": "Animali",
+        "title": "L’avventura nella giungla",
+        "body": "Nel cuore della giungla il tuo bambino fa amicizia con animali straordinari."
+      },
+      {
+        "tag": "Superpoteri",
+        "title": "La missione da supereroe",
+        "body": "Mantello addosso e poteri pronti: oggi la città ha bisogno di lui."
+      }
+    ]
+  },
+  "words": {
+    "title1": "Le tue parole",
+    "title2": "chiudono il film.",
+    "body": "Aggiungi un messaggio solo per lui o lei. Appare prima dei titoli di coda.",
+    "card": [
+      "Per Mia,",
+      "eri coraggiosa molto prima di avere un mantello.",
+      "Con amore, mamma e papà"
+    ]
+  },
+  "prices": {
+    "title": "Paghi una volta. Nessun abbonamento.",
+    "plans": [
+      {
+        "length": "1½ minuti",
+        "note": "Una breve avventura"
+      },
+      {
+        "length": "2 minuti",
+        "note": "Con un amico o un fratello"
+      },
+      {
+        "length": "3 minuti",
+        "note": "Più spazio per la storia"
+      }
+    ],
+    "sample": "Prezzi di esempio. Da sostituire prima del lancio."
+  },
+  "extras": {
+    "title": "Ancora più da scartare",
+    "items": [
+      {
+        "title": "Una canzone con il suo nome",
+        "body": "Suona nei titoli di coda."
+      },
+      {
+        "title": "Libro illustrato (PDF)",
+        "body": "Il film come favola della buonanotte da stampare."
+      },
+      {
+        "title": "Una lettera letta ad alta voce",
+        "body": "Il tuo messaggio, recitato nel film."
+      },
+      {
+        "title": "Audiostoria",
+        "body": "L’avventura per i viaggi in auto e la nanna."
+      }
+    ]
+  },
+  "closing": {
+    "title": "Regalagli una storia di cui fa parte.",
+    "body": "Guarda il tuo bambino nel film prima di pagare.",
+    "cta": "Crea il suo film",
+    "alt": "Bambino a cartoni con mantello davanti a un castello"
+  },
+  "notFound": {
+    "title": "Pagina non trovata",
+    "back": "Torna alla home page"
+  },
+  "gift": {
+    "eyebrow": "Il regalo dell’anno",
+    "title": "Un regalo da guardare mille volte.",
+    "body": "Non un altro giocattolo da scartare e dimenticare, ma un film con il tuo bambino protagonista, da guardare tutti insieme.",
+    "cta": "Regala un film",
+    "alt": "Bambino a cartoni con mantello accanto a un albero di Natale"
+  },
+  "reviews": {
+    "eyebrow": "Recensioni",
+    "title": "Piccoli visi. Grandi emozioni.",
+    "label": "Recensione di prova",
+    "samples": [
+      "Qui andranno le parole di un genitore sulla reazione del suo bambino.",
+      "Qui andranno le parole di un nonno o una nonna sul film regalato.",
+      "Qui andranno le parole di una famiglia sulla somiglianza e sulla storia."
+    ]
+  },
+  "safety": {
+    "title": "La foto del tuo bambino è al sicuro.",
+    "items": [
+      {
+        "title": "Usata solo per il film",
+        "body": "Usiamo la foto per creare il film e non ci addestriamo modelli di IA."
+      },
+      {
+        "title": "Mai venduta",
+        "body": "La trattano solo i servizi che aiutano a realizzare il film."
+      },
+      {
+        "title": "Poi cancellata",
+        "body": "La foto originale viene cancellata 7 giorni dopo la consegna, o prima se lo chiedi."
+      }
+    ]
+  },
+  "guarantee": {
+    "title": "Garanzia soddisfatti di 30 giorni",
+    "body": "Se al tuo bambino il film non piace, o c’è un difetto visibile, chiedi il rimborso entro 30 giorni dalla consegna. La garanzia si aggiunge ai tuoi diritti di legge."
+  },
+  "faq": {
+    "eyebrow": "FAQ",
+    "title": "Le domande dei genitori.",
+    "items": [
+      {
+        "q": "L’eroe somiglierà davvero al mio bambino?",
+        "a": "Creiamo l’eroe dalla sua foto e lo vedi nel film prima di pagare. Se somiglianza, capelli o carnagione non vanno, chiedici una correzione."
+      },
+      {
+        "q": "Devo pagare prima di vedere qualcosa?",
+        "a": "No. Prima vedi un’anteprima e paghi solo se ti piace."
+      },
+      {
+        "q": "Quale foto è la migliore?",
+        "a": "Una foto nitida, di fronte e con buona luce, solo il viso del bambino e senza occhiali da sole."
+      },
+      {
+        "q": "La foto del mio bambino è al sicuro?",
+        "a": "Serve solo per il film, non viene mai venduta ed è cancellata 7 giorni dopo la consegna. Puoi chiederne prima la cancellazione."
+      },
+      {
+        "q": "Quanto tempo ci vuole per ricevere il film?",
+        "a": "Il tempo di consegna previsto ti viene indicato prima del pagamento."
+      },
+      {
+        "q": "Come lo guardiamo? Anche in TV?",
+        "a": "Ricevi un file video che funziona su telefono, tablet, computer e TV."
+      },
+      {
+        "q": "Posso regalarlo?",
+        "a": "Sì. Invia il file alla famiglia o conservalo per il gran giorno."
+      },
+      {
+        "q": "Per quali età è pensato?",
+        "a": "Le avventure sono scritte per bambini da 1 a 10 anni."
+      }
+    ]
+  },
+  "footer": {
+    "tagline": "Cartoni personalizzati con il tuo bambino protagonista.",
+    "shop": "Negozio",
+    "all": "Tutte le avventure",
+    "gift": "Regala un film",
+    "help": "Aiuto",
+    "contact": "Contatti",
+    "delete": "Richiedi la cancellazione della foto",
+    "question": "Domande sull’avventura del tuo bambino?",
+    "questionBody": "Ti aiutiamo a scegliere la storia, aprire il film o chiedere una correzione."
+  }
+}

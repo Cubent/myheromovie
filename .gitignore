@@ -1,0 +1,12 @@
+node_modules/
+.next/
+next-env.d.ts
+*.tsbuildinfo
+.env*
+.vercel
+*.log
+.DS_Store
+Thumbs.db
+
+# Saved third-party page used as a design reference; not ours to publish.
+Regalo di Natale*

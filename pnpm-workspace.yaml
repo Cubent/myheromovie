@@ -1,0 +1,12 @@
+packages:
+  - "apps/*"
+
+# pnpm 10 blocks dependency build scripts by default; sharp (Next.js image
+# optimization) needs its one.
+onlyBuiltDependencies:
+  - sharp
+
+# Security: raise the vulnerable versions Next.js pulls in on its own.
+overrides:
+  postcss: ^8.5.23
+  sharp: ^0.35.5

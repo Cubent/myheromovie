@@ -1,0 +1,244 @@
+{
+  "meta": {
+    "title": "My Hero Movie: a cartoon film starring your child",
+    "description": "Turn your child into the hero of their own cartoon movie. A personalised animated film made from your photos and story."
+  },
+  "header": {
+    "adventures": "Adventures",
+    "how": "How it works",
+    "prices": "Prices",
+    "faq": "FAQ",
+    "cta": "Create the film",
+    "language": "Choose language"
+  },
+  "hero": {
+    "title1": "Your child’s very own cartoon movie.",
+    "title2": "Starring them as the hero.",
+    "cta": "Create their film",
+    "points": [
+      "Made from your photos and story",
+      "One payment, no subscription",
+      "A grown-up places every order"
+    ],
+    "alt": "Three cartoon kid heroes in capes above a city",
+    "preview": "Free preview",
+    "previewNote": "no payment details needed"
+  },
+  "becomes": {
+    "title": "Your photos become cartoon heroes.",
+    "photo": "your photo",
+    "alts": [
+      "Cartoon girl in a cape flying over a city",
+      "Cartoon boy in a cape on a purple moon",
+      "Cartoon girl in a cape swimming with fish"
+    ]
+  },
+  "cinema": {
+    "title1": "Big adventure.",
+    "title2": "Your little one.",
+    "soon": "Sample film coming soon",
+    "alt": "Two cartoon kid heroes on a moon"
+  },
+  "how": {
+    "eyebrow": "How it works",
+    "title": "From one photo to their own movie.",
+    "cta": "Choose their adventure",
+    "items": [
+      {
+        "title": "Pick an adventure",
+        "body": "Choose the story your child will love the most."
+      },
+      {
+        "title": "Add one photo",
+        "body": "A clear photo of your child’s face is all we need."
+      },
+      {
+        "title": "See them in the movie",
+        "body": "Preview your child as the hero before you pay."
+      }
+    ]
+  },
+  "adventures": {
+    "title": "Choose their adventure.",
+    "ages": "Ages 1–10",
+    "featured": "Our favourite",
+    "items": [
+      {
+        "tag": "Christmas",
+        "title": "The Christmas Adventure",
+        "body": "Your child hops aboard the sleigh and helps Santa save Christmas night."
+      },
+      {
+        "tag": "Dinosaurs",
+        "title": "The Dinosaur Adventure",
+        "body": "A trip back in time, where only your child can bring the lost baby dinosaur home."
+      },
+      {
+        "tag": "Princess & fairy",
+        "title": "The Magical Kingdom",
+        "body": "An enchanted kingdom is waiting to crown your child as its hero."
+      },
+      {
+        "tag": "Pirates",
+        "title": "Pirate Treasure Hunt",
+        "body": "Hoist the sails, cross the wild sea and follow the map to the treasure."
+      },
+      {
+        "tag": "Animals",
+        "title": "The Jungle Adventure",
+        "body": "Deep in the jungle, your child makes friends with some amazing creatures."
+      },
+      {
+        "tag": "Superpowers",
+        "title": "The Superhero Mission",
+        "body": "Cape on, powers ready: the city needs your child today."
+      }
+    ]
+  },
+  "words": {
+    "title1": "Your words",
+    "title2": "close the film.",
+    "body": "Add a message just for them. It appears on screen before the credits roll.",
+    "card": [
+      "For Mia,",
+      "you were brave long before you had a cape.",
+      "Love, Mum and Dad"
+    ]
+  },
+  "prices": {
+    "title": "Pay once. No subscription.",
+    "plans": [
+      {
+        "length": "1½ minutes",
+        "note": "A short adventure"
+      },
+      {
+        "length": "2 minutes",
+        "note": "Adds a friend or sibling"
+      },
+      {
+        "length": "3 minutes",
+        "note": "Most room for the story"
+      }
+    ],
+    "sample": "Sample prices. Replace them before launch."
+  },
+  "extras": {
+    "title": "Even more to unwrap",
+    "items": [
+      {
+        "title": "A song with their name",
+        "body": "Plays over the end credits."
+      },
+      {
+        "title": "Picture book (PDF)",
+        "body": "The film as a bedtime story to print."
+      },
+      {
+        "title": "A letter read aloud",
+        "body": "Your own message, spoken inside the film."
+      },
+      {
+        "title": "Audio story",
+        "body": "The adventure for car rides and bedtime."
+      }
+    ]
+  },
+  "closing": {
+    "title": "Give them a story they’re in.",
+    "body": "See your child in the movie before you pay.",
+    "cta": "Create their movie",
+    "alt": "Cartoon child in a cape outside a castle"
+  },
+  "notFound": {
+    "title": "Page not found",
+    "back": "Back to the homepage"
+  },
+  "gift": {
+    "eyebrow": "The gift of the year",
+    "title": "A gift they’ll watch again and again.",
+    "body": "Not one more toy to unwrap and forget, but a film with your child as the hero, for the whole family to watch together.",
+    "cta": "Give the gift of a movie",
+    "alt": "Cartoon child in a cape beside a Christmas tree"
+  },
+  "reviews": {
+    "eyebrow": "Reviews",
+    "title": "Little faces. Big emotions.",
+    "label": "Placeholder review",
+    "samples": [
+      "A parent’s words about how their child reacted will go here.",
+      "A grandparent’s words about giving the film as a gift will go here.",
+      "A family’s words about the likeness and the story will go here."
+    ]
+  },
+  "safety": {
+    "title": "Your child’s photo stays safe.",
+    "items": [
+      {
+        "title": "Used only for the movie",
+        "body": "We use the photo to make your child’s film, and we don’t train AI models on it."
+      },
+      {
+        "title": "Never sold",
+        "body": "Only the services that help make the film ever handle it."
+      },
+      {
+        "title": "Deleted afterwards",
+        "body": "The original photo is deleted 7 days after delivery, or sooner if you ask."
+      }
+    ]
+  },
+  "guarantee": {
+    "title": "30-day happiness guarantee",
+    "body": "If your child doesn’t enjoy the movie, or something is visibly wrong with it, ask for a refund within 30 days of delivery. This comes on top of your statutory rights."
+  },
+  "faq": {
+    "eyebrow": "FAQ",
+    "title": "Questions parents ask.",
+    "items": [
+      {
+        "q": "Will the hero really look like my child?",
+        "a": "We build the hero from your child’s photo, and you see them in the movie before you pay. If the likeness, hair or skin tone is not right, ask us for a correction."
+      },
+      {
+        "q": "Do I have to pay before seeing anything?",
+        "a": "No. You see a preview first and only pay if you are happy with it."
+      },
+      {
+        "q": "What kind of photo works best?",
+        "a": "A sharp, front-facing photo in good light, with only your child’s face and no sunglasses."
+      },
+      {
+        "q": "Is my child’s photo safe?",
+        "a": "It is used only to make the film, never sold, and deleted 7 days after delivery. You can ask us to delete it sooner."
+      },
+      {
+        "q": "How long does it take to receive the movie?",
+        "a": "You will see the expected delivery time before you pay."
+      },
+      {
+        "q": "How do we watch it? Can we play it on the TV?",
+        "a": "You get a video file that plays on phones, tablets, computers and TVs."
+      },
+      {
+        "q": "Can I give it as a gift?",
+        "a": "Yes. Send the file to the family, or save it for the big day and watch it together."
+      },
+      {
+        "q": "What ages is it for?",
+        "a": "The adventures are written for children aged 1 to 10."
+      }
+    ]
+  },
+  "footer": {
+    "tagline": "Personalised cartoon movies where your child is the hero.",
+    "shop": "Shop",
+    "all": "All adventures",
+    "gift": "Gift a movie",
+    "help": "Help",
+    "contact": "Contact",
+    "delete": "Request photo deletion",
+    "question": "A question about your child’s adventure?",
+    "questionBody": "We can help you choose a story, open your movie or request a correction."
+  }
+}

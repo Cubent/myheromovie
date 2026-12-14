@@ -1,0 +1,244 @@
+{
+  "meta": {
+    "title": "My Hero Movie: ein Zeichentrickfilm mit deinem Kind in der Hauptrolle",
+    "description": "Mach dein Kind zum Helden seines eigenen Zeichentrickfilms. Ein persönlicher Animationsfilm aus deinen Fotos und deiner Geschichte."
+  },
+  "header": {
+    "adventures": "Abenteuer",
+    "how": "So geht’s",
+    "prices": "Preise",
+    "faq": "FAQ",
+    "cta": "Film erstellen",
+    "language": "Sprache wählen"
+  },
+  "hero": {
+    "title1": "Der eigene Zeichentrickfilm für dein Kind.",
+    "title2": "Als Held der Geschichte.",
+    "cta": "Film erstellen",
+    "points": [
+      "Aus deinen Fotos und deiner Geschichte",
+      "Einmal zahlen, kein Abo",
+      "Jede Bestellung gibt ein Erwachsener auf"
+    ],
+    "alt": "Drei gezeichnete Kinderhelden mit Umhang über einer Stadt",
+    "preview": "Kostenlose Vorschau",
+    "previewNote": "ohne Zahlungsdaten"
+  },
+  "becomes": {
+    "title": "Aus deinen Fotos werden Zeichentrickhelden.",
+    "photo": "dein Foto",
+    "alts": [
+      "Gezeichnetes Mädchen mit Umhang fliegt über eine Stadt",
+      "Gezeichneter Junge mit Umhang auf einem lila Mond",
+      "Gezeichnetes Mädchen mit Umhang schwimmt mit Fischen"
+    ]
+  },
+  "cinema": {
+    "title1": "Großes Abenteuer.",
+    "title2": "Dein kleiner Held.",
+    "soon": "Beispielfilm folgt bald",
+    "alt": "Zwei gezeichnete Kinderhelden auf einem Mond"
+  },
+  "how": {
+    "eyebrow": "So geht’s",
+    "title": "Von einem Foto zum eigenen Film.",
+    "cta": "Abenteuer wählen",
+    "items": [
+      {
+        "title": "Wähle ein Abenteuer",
+        "body": "Such die Geschichte aus, die dein Kind am meisten lieben wird."
+      },
+      {
+        "title": "Lade ein Foto hoch",
+        "body": "Ein deutliches Foto vom Gesicht deines Kindes genügt."
+      },
+      {
+        "title": "Sieh dein Kind im Film",
+        "body": "Schau dir die Vorschau an, bevor du bezahlst."
+      }
+    ]
+  },
+  "adventures": {
+    "title": "Wähle das Abenteuer.",
+    "ages": "1–10 Jahre",
+    "featured": "Unser Favorit",
+    "items": [
+      {
+        "tag": "Weihnachten",
+        "title": "Das Weihnachtsabenteuer",
+        "body": "Dein Kind steigt in den Schlitten und hilft dem Weihnachtsmann, die Heilige Nacht zu retten."
+      },
+      {
+        "tag": "Dinosaurier",
+        "title": "Das Dinosaurier-Abenteuer",
+        "body": "Eine Zeitreise, bei der nur dein Kind das verirrte Dinobaby nach Hause bringen kann."
+      },
+      {
+        "tag": "Prinzessin & Fee",
+        "title": "Das Zauberreich",
+        "body": "Ein verzaubertes Königreich wartet darauf, dein Kind zu seinem Helden zu krönen."
+      },
+      {
+        "tag": "Piraten",
+        "title": "Die Schatzsuche der Piraten",
+        "body": "Segel setzen, das wilde Meer überqueren und der Karte bis zum Schatz folgen."
+      },
+      {
+        "tag": "Tiere",
+        "title": "Das Dschungelabenteuer",
+        "body": "Tief im Dschungel schließt dein Kind Freundschaft mit erstaunlichen Tieren."
+      },
+      {
+        "tag": "Superkräfte",
+        "title": "Die Superhelden-Mission",
+        "body": "Umhang an, Kräfte bereit: Heute braucht die Stadt dein Kind."
+      }
+    ]
+  },
+  "words": {
+    "title1": "Deine Worte",
+    "title2": "beenden den Film.",
+    "body": "Füge eine persönliche Botschaft hinzu. Sie erscheint vor dem Abspann.",
+    "card": [
+      "Für Mia,",
+      "du warst mutig, lange bevor du einen Umhang hattest.",
+      "In Liebe, Mama und Papa"
+    ]
+  },
+  "prices": {
+    "title": "Einmal zahlen. Kein Abo.",
+    "plans": [
+      {
+        "length": "1½ Minuten",
+        "note": "Ein kurzes Abenteuer"
+      },
+      {
+        "length": "2 Minuten",
+        "note": "Mit Freund oder Geschwisterkind"
+      },
+      {
+        "length": "3 Minuten",
+        "note": "Am meisten Platz für die Geschichte"
+      }
+    ],
+    "sample": "Beispielpreise. Vor dem Start ersetzen."
+  },
+  "extras": {
+    "title": "Noch mehr zum Auspacken",
+    "items": [
+      {
+        "title": "Ein Lied mit seinem Namen",
+        "body": "Läuft im Abspann."
+      },
+      {
+        "title": "Bilderbuch (PDF)",
+        "body": "Der Film als Gutenachtgeschichte zum Ausdrucken."
+      },
+      {
+        "title": "Ein vorgelesener Brief",
+        "body": "Deine eigene Botschaft, gesprochen im Film."
+      },
+      {
+        "title": "Hörgeschichte",
+        "body": "Das Abenteuer für Autofahrten und zum Einschlafen."
+      }
+    ]
+  },
+  "closing": {
+    "title": "Schenk eine Geschichte, in der dein Kind mitspielt.",
+    "body": "Sieh dein Kind im Film, bevor du bezahlst.",
+    "cta": "Film erstellen",
+    "alt": "Gezeichnetes Kind mit Umhang vor einer Burg"
+  },
+  "notFound": {
+    "title": "Seite nicht gefunden",
+    "back": "Zurück zur Startseite"
+  },
+  "gift": {
+    "eyebrow": "Das Geschenk des Jahres",
+    "title": "Ein Geschenk, das immer wieder läuft.",
+    "body": "Kein Spielzeug, das ausgepackt und vergessen wird, sondern ein Film mit deinem Kind als Held, den die ganze Familie zusammen anschaut.",
+    "cta": "Einen Film verschenken",
+    "alt": "Gezeichnetes Kind mit Umhang neben einem Weihnachtsbaum"
+  },
+  "reviews": {
+    "eyebrow": "Bewertungen",
+    "title": "Kleine Gesichter. Große Gefühle.",
+    "label": "Platzhalter",
+    "samples": [
+      "Hier steht später, wie ein Elternteil die Reaktion des Kindes beschreibt.",
+      "Hier steht später, wie Großeltern den Film als Geschenk erlebt haben.",
+      "Hier steht später, was eine Familie über Ähnlichkeit und Geschichte sagt."
+    ]
+  },
+  "safety": {
+    "title": "Das Foto deines Kindes bleibt geschützt.",
+    "items": [
+      {
+        "title": "Nur für den Film",
+        "body": "Wir nutzen das Foto für den Film deines Kindes und trainieren damit keine KI-Modelle."
+      },
+      {
+        "title": "Niemals verkauft",
+        "body": "Nur die Dienste, die beim Erstellen des Films helfen, verarbeiten es."
+      },
+      {
+        "title": "Danach gelöscht",
+        "body": "Das Originalfoto wird 7 Tage nach der Lieferung gelöscht, auf Wunsch früher."
+      }
+    ]
+  },
+  "guarantee": {
+    "title": "30 Tage Zufriedenheitsgarantie",
+    "body": "Gefällt deinem Kind der Film nicht oder ist sichtbar etwas falsch, kannst du innerhalb von 30 Tagen nach Lieferung eine Rückerstattung verlangen. Deine gesetzlichen Rechte bleiben unberührt."
+  },
+  "faq": {
+    "eyebrow": "FAQ",
+    "title": "Fragen, die Eltern stellen.",
+    "items": [
+      {
+        "q": "Sieht der Held wirklich wie mein Kind aus?",
+        "a": "Wir zeichnen den Helden nach dem Foto deines Kindes, und du siehst ihn im Film, bevor du bezahlst. Stimmen Ähnlichkeit, Haare oder Hautton nicht, bitte uns um eine Korrektur."
+      },
+      {
+        "q": "Muss ich bezahlen, bevor ich etwas sehe?",
+        "a": "Nein. Du siehst zuerst eine Vorschau und bezahlst nur, wenn sie dir gefällt."
+      },
+      {
+        "q": "Welches Foto eignet sich am besten?",
+        "a": "Ein scharfes Foto von vorn bei gutem Licht, nur mit dem Gesicht deines Kindes und ohne Sonnenbrille."
+      },
+      {
+        "q": "Ist das Foto meines Kindes sicher?",
+        "a": "Es wird nur für den Film verwendet, nie verkauft und 7 Tage nach der Lieferung gelöscht. Auf Wunsch löschen wir es früher."
+      },
+      {
+        "q": "Wie lange dauert es, bis der Film kommt?",
+        "a": "Die voraussichtliche Lieferzeit siehst du, bevor du bezahlst."
+      },
+      {
+        "q": "Wie schauen wir ihn an? Auch auf dem Fernseher?",
+        "a": "Du bekommst eine Videodatei für Handy, Tablet, Computer und Fernseher."
+      },
+      {
+        "q": "Kann ich ihn verschenken?",
+        "a": "Ja. Schick die Datei an die Familie oder hebt sie für den großen Tag auf."
+      },
+      {
+        "q": "Für welches Alter ist der Film?",
+        "a": "Die Abenteuer sind für Kinder von 1 bis 10 Jahren geschrieben."
+      }
+    ]
+  },
+  "footer": {
+    "tagline": "Persönliche Zeichentrickfilme mit deinem Kind als Held.",
+    "shop": "Shop",
+    "all": "Alle Abenteuer",
+    "gift": "Film verschenken",
+    "help": "Hilfe",
+    "contact": "Kontakt",
+    "delete": "Fotolöschung anfordern",
+    "question": "Fragen zum Abenteuer deines Kindes?",
+    "questionBody": "Wir helfen bei der Wahl der Geschichte, beim Öffnen des Films oder bei einer Korrektur."
+  }
+}

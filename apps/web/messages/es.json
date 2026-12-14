@@ -1,0 +1,244 @@
+{
+  "meta": {
+    "title": "My Hero Movie: una película de dibujos con tu hijo de protagonista",
+    "description": "Convierte a tu hijo en el héroe de su propia película de dibujos. Una película animada personalizada a partir de tus fotos y tu historia."
+  },
+  "header": {
+    "adventures": "Aventuras",
+    "how": "Cómo funciona",
+    "prices": "Precios",
+    "faq": "Preguntas",
+    "cta": "Crear la película",
+    "language": "Elegir idioma"
+  },
+  "hero": {
+    "title1": "Una película de dibujos solo de tu peque.",
+    "title2": "Como protagonista y héroe.",
+    "cta": "Crear su película",
+    "points": [
+      "Hecha con tus fotos y tu historia",
+      "Un solo pago, sin suscripción",
+      "Cada pedido lo hace una persona adulta"
+    ],
+    "alt": "Tres pequeños héroes de dibujos con capa sobre una ciudad",
+    "preview": "Vista previa gratis",
+    "previewNote": "sin datos de pago"
+  },
+  "becomes": {
+    "title": "Tus fotos se convierten en héroes de dibujos.",
+    "photo": "tu foto",
+    "alts": [
+      "Niña de dibujos con capa volando sobre una ciudad",
+      "Niño de dibujos con capa en una luna morada",
+      "Niña de dibujos con capa nadando con peces"
+    ]
+  },
+  "cinema": {
+    "title1": "Una gran aventura.",
+    "title2": "Tu pequeño gran héroe.",
+    "soon": "Película de muestra muy pronto",
+    "alt": "Dos pequeños héroes de dibujos en una luna"
+  },
+  "how": {
+    "eyebrow": "Cómo funciona",
+    "title": "De una foto a su propia película.",
+    "cta": "Elegir su aventura",
+    "items": [
+      {
+        "title": "Elige una aventura",
+        "body": "Escoge la historia que más le va a gustar a tu peque."
+      },
+      {
+        "title": "Añade una foto",
+        "body": "Basta con una foto nítida de la cara de tu peque."
+      },
+      {
+        "title": "Míralo en la película",
+        "body": "Ve el avance con tu peque de protagonista antes de pagar."
+      }
+    ]
+  },
+  "adventures": {
+    "title": "Elige su aventura.",
+    "ages": "1–10 años",
+    "featured": "Nuestra favorita",
+    "items": [
+      {
+        "tag": "Navidad",
+        "title": "La aventura de Navidad",
+        "body": "Tu peque sube al trineo y ayuda a Papá Noel a salvar la Nochebuena."
+      },
+      {
+        "tag": "Dinosaurios",
+        "title": "La aventura de los dinosaurios",
+        "body": "Un viaje en el tiempo en el que solo tu peque puede llevar a casa a la cría perdida."
+      },
+      {
+        "tag": "Princesas y hadas",
+        "title": "El reino mágico",
+        "body": "Un reino encantado espera para coronar a tu peque como su héroe."
+      },
+      {
+        "tag": "Piratas",
+        "title": "La búsqueda del tesoro pirata",
+        "body": "A izar velas: cruzar el mar bravo y seguir el mapa hasta el tesoro."
+      },
+      {
+        "tag": "Animales",
+        "title": "La aventura en la selva",
+        "body": "En plena selva, tu peque hace amistad con animales asombrosos."
+      },
+      {
+        "tag": "Superpoderes",
+        "title": "La misión de superhéroe",
+        "body": "Capa puesta y poderes listos: hoy la ciudad necesita a tu peque."
+      }
+    ]
+  },
+  "words": {
+    "title1": "Tus palabras",
+    "title2": "cierran la película.",
+    "body": "Añade un mensaje solo para tu peque. Aparece antes de los créditos.",
+    "card": [
+      "Para Mia:",
+      "ya eras valiente mucho antes de tener capa.",
+      "Con cariño, mamá y papá"
+    ]
+  },
+  "prices": {
+    "title": "Pagas una vez. Sin suscripción.",
+    "plans": [
+      {
+        "length": "1½ minutos",
+        "note": "Una aventura corta"
+      },
+      {
+        "length": "2 minutos",
+        "note": "Con un amigo o hermano"
+      },
+      {
+        "length": "3 minutos",
+        "note": "Más espacio para la historia"
+      }
+    ],
+    "sample": "Precios de ejemplo. Cámbialos antes del lanzamiento."
+  },
+  "extras": {
+    "title": "Aún más por desenvolver",
+    "items": [
+      {
+        "title": "Una canción con su nombre",
+        "body": "Suena en los créditos finales."
+      },
+      {
+        "title": "Libro ilustrado (PDF)",
+        "body": "La película como cuento para imprimir."
+      },
+      {
+        "title": "Una carta leída en voz alta",
+        "body": "Tu mensaje, narrado dentro de la película."
+      },
+      {
+        "title": "Audiocuento",
+        "body": "La aventura para el coche y la hora de dormir."
+      }
+    ]
+  },
+  "closing": {
+    "title": "Regálale una historia en la que sale.",
+    "body": "Mira a tu peque en la película antes de pagar.",
+    "cta": "Crear su película",
+    "alt": "Niño de dibujos con capa delante de un castillo"
+  },
+  "notFound": {
+    "title": "Página no encontrada",
+    "back": "Volver al inicio"
+  },
+  "gift": {
+    "eyebrow": "El regalo del año",
+    "title": "Un regalo que verá una y otra vez.",
+    "body": "No otro juguete que se abre y se olvida, sino una película con tu peque de héroe para verla en familia.",
+    "cta": "Regalar una película",
+    "alt": "Niño de dibujos con capa junto a un árbol de Navidad"
+  },
+  "reviews": {
+    "eyebrow": "Opiniones",
+    "title": "Caritas pequeñas. Grandes emociones.",
+    "label": "Opinión de ejemplo",
+    "samples": [
+      "Aquí irá lo que cuente una madre o un padre sobre la reacción de su peque.",
+      "Aquí irá lo que cuenten unos abuelos sobre regalar la película.",
+      "Aquí irá lo que cuente una familia sobre el parecido y la historia."
+    ]
+  },
+  "safety": {
+    "title": "La foto de tu peque está protegida.",
+    "items": [
+      {
+        "title": "Solo para la película",
+        "body": "Usamos la foto para hacer su película y no entrenamos modelos de IA con ella."
+      },
+      {
+        "title": "Nunca se vende",
+        "body": "Solo la tratan los servicios que ayudan a crear la película."
+      },
+      {
+        "title": "Después se borra",
+        "body": "La foto original se borra 7 días después de la entrega, o antes si lo pides."
+      }
+    ]
+  },
+  "guarantee": {
+    "title": "Garantía de satisfacción de 30 días",
+    "body": "Si a tu peque no le gusta la película o tiene un fallo visible, pide el reembolso en los 30 días siguientes a la entrega. Se suma a tus derechos legales."
+  },
+  "faq": {
+    "eyebrow": "Preguntas frecuentes",
+    "title": "Lo que preguntan las familias.",
+    "items": [
+      {
+        "q": "¿El héroe se parecerá de verdad a mi peque?",
+        "a": "Creamos el héroe a partir de su foto y lo ves en la película antes de pagar. Si el parecido, el pelo o el tono de piel no encajan, pide una corrección."
+      },
+      {
+        "q": "¿Tengo que pagar antes de ver algo?",
+        "a": "No. Primero ves un avance y solo pagas si te gusta."
+      },
+      {
+        "q": "¿Qué foto funciona mejor?",
+        "a": "Una foto nítida, de frente y con buena luz, solo con la cara y sin gafas de sol."
+      },
+      {
+        "q": "¿Está segura la foto de mi peque?",
+        "a": "Solo se usa para la película, nunca se vende y se borra 7 días después de la entrega. Puedes pedir que la borremos antes."
+      },
+      {
+        "q": "¿Cuánto tarda en llegar la película?",
+        "a": "Verás el plazo de entrega previsto antes de pagar."
+      },
+      {
+        "q": "¿Cómo la vemos? ¿Se puede en la tele?",
+        "a": "Recibes un archivo de vídeo para móvil, tableta, ordenador y televisión."
+      },
+      {
+        "q": "¿Puedo regalarla?",
+        "a": "Sí. Envía el archivo a la familia o guárdalo para el gran día."
+      },
+      {
+        "q": "¿Para qué edades es?",
+        "a": "Las aventuras están escritas para niños de 1 a 10 años."
+      }
+    ]
+  },
+  "footer": {
+    "tagline": "Películas de dibujos personalizadas con tu peque de héroe.",
+    "shop": "Tienda",
+    "all": "Todas las aventuras",
+    "gift": "Regalar una película",
+    "help": "Ayuda",
+    "contact": "Contacto",
+    "delete": "Pedir el borrado de la foto",
+    "question": "¿Dudas sobre la aventura de tu peque?",
+    "questionBody": "Te ayudamos a elegir historia, abrir la película o pedir una corrección."
+  }
+}

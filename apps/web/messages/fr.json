@@ -1,0 +1,244 @@
+{
+  "meta": {
+    "title": "My Hero Movie : un dessin animé dont votre enfant est la vedette",
+    "description": "Faites de votre enfant le héros de son propre dessin animé. Un film d’animation personnalisé, créé à partir de vos photos et de votre histoire."
+  },
+  "header": {
+    "adventures": "Aventures",
+    "how": "Comment ça marche",
+    "prices": "Tarifs",
+    "faq": "FAQ",
+    "cta": "Créer le film",
+    "language": "Choisir la langue"
+  },
+  "hero": {
+    "title1": "Le dessin animé rien qu’à votre enfant.",
+    "title2": "Dans le rôle du héros.",
+    "cta": "Créer son film",
+    "points": [
+      "Créé à partir de vos photos et de votre histoire",
+      "Un seul paiement, sans abonnement",
+      "Chaque commande est passée par un adulte"
+    ],
+    "alt": "Trois petits héros de dessin animé en cape au-dessus d’une ville",
+    "preview": "Aperçu gratuit",
+    "previewNote": "sans coordonnées de paiement"
+  },
+  "becomes": {
+    "title": "Vos photos deviennent des héros animés.",
+    "photo": "votre photo",
+    "alts": [
+      "Fillette dessinée en cape volant au-dessus d’une ville",
+      "Garçon dessiné en cape sur une lune violette",
+      "Fillette dessinée en cape nageant avec des poissons"
+    ]
+  },
+  "cinema": {
+    "title1": "Grande aventure.",
+    "title2": "Votre petit héros.",
+    "soon": "Film d’exemple bientôt disponible",
+    "alt": "Deux petits héros de dessin animé sur une lune"
+  },
+  "how": {
+    "eyebrow": "Comment ça marche",
+    "title": "D’une photo à son propre film.",
+    "cta": "Choisir son aventure",
+    "items": [
+      {
+        "title": "Choisissez une aventure",
+        "body": "Prenez l’histoire que votre enfant aimera le plus."
+      },
+      {
+        "title": "Ajoutez une photo",
+        "body": "Une photo nette du visage de votre enfant suffit."
+      },
+      {
+        "title": "Voyez-le dans le film",
+        "body": "Découvrez l’aperçu avec votre enfant en héros avant de payer."
+      }
+    ]
+  },
+  "adventures": {
+    "title": "Choisissez son aventure.",
+    "ages": "1–10 ans",
+    "featured": "Notre préférée",
+    "items": [
+      {
+        "tag": "Noël",
+        "title": "L’aventure de Noël",
+        "body": "Votre enfant monte dans le traîneau et aide le Père Noël à sauver la nuit de Noël."
+      },
+      {
+        "tag": "Dinosaures",
+        "title": "L’aventure des dinosaures",
+        "body": "Un voyage dans le temps où seul votre enfant peut ramener le bébé dinosaure égaré."
+      },
+      {
+        "tag": "Princesses et fées",
+        "title": "Le royaume magique",
+        "body": "Un royaume enchanté attend de couronner votre enfant comme son héros."
+      },
+      {
+        "tag": "Pirates",
+        "title": "La chasse au trésor des pirates",
+        "body": "Hissez les voiles : traversez la mer et suivez la carte jusqu’au trésor."
+      },
+      {
+        "tag": "Animaux",
+        "title": "L’aventure dans la jungle",
+        "body": "Au cœur de la jungle, votre enfant se lie d’amitié avec d’étonnants animaux."
+      },
+      {
+        "tag": "Super-pouvoirs",
+        "title": "La mission de super-héros",
+        "body": "Cape sur le dos, pouvoirs prêts : la ville a besoin de votre enfant."
+      }
+    ]
+  },
+  "words": {
+    "title1": "Vos mots",
+    "title2": "terminent le film.",
+    "body": "Ajoutez un message rien que pour votre enfant. Il apparaît avant le générique.",
+    "card": [
+      "Pour Mia,",
+      "tu étais courageuse bien avant d’avoir une cape.",
+      "Avec amour, maman et papa"
+    ]
+  },
+  "prices": {
+    "title": "Un seul paiement. Sans abonnement.",
+    "plans": [
+      {
+        "length": "1 min 30",
+        "note": "Une courte aventure"
+      },
+      {
+        "length": "2 minutes",
+        "note": "Avec un ami, un frère ou une sœur"
+      },
+      {
+        "length": "3 minutes",
+        "note": "Le plus de place pour l’histoire"
+      }
+    ],
+    "sample": "Tarifs d’exemple. À remplacer avant le lancement."
+  },
+  "extras": {
+    "title": "Encore plus à déballer",
+    "items": [
+      {
+        "title": "Une chanson à son prénom",
+        "body": "Jouée pendant le générique."
+      },
+      {
+        "title": "Livre illustré (PDF)",
+        "body": "Le film en histoire du soir à imprimer."
+      },
+      {
+        "title": "Une lettre lue à voix haute",
+        "body": "Votre message, dit dans le film."
+      },
+      {
+        "title": "Histoire audio",
+        "body": "L’aventure pour la voiture et le coucher."
+      }
+    ]
+  },
+  "closing": {
+    "title": "Offrez-lui une histoire dont il est.",
+    "body": "Voyez votre enfant dans le film avant de payer.",
+    "cta": "Créer son film",
+    "alt": "Enfant dessiné en cape devant un château"
+  },
+  "notFound": {
+    "title": "Page introuvable",
+    "back": "Retour à l’accueil"
+  },
+  "gift": {
+    "eyebrow": "Le cadeau de l’année",
+    "title": "Un cadeau à revoir encore et encore.",
+    "body": "Pas un jouet de plus qu’on déballe et qu’on oublie, mais un film dont votre enfant est le héros, à regarder en famille.",
+    "cta": "Offrir un film",
+    "alt": "Enfant dessiné en cape près d’un sapin de Noël"
+  },
+  "reviews": {
+    "eyebrow": "Avis",
+    "title": "Petits visages. Grandes émotions.",
+    "label": "Avis provisoire",
+    "samples": [
+      "Ici, les mots d’un parent sur la réaction de son enfant.",
+      "Ici, les mots d’un grand-parent qui a offert le film.",
+      "Ici, les mots d’une famille sur la ressemblance et l’histoire."
+    ]
+  },
+  "safety": {
+    "title": "La photo de votre enfant reste protégée.",
+    "items": [
+      {
+        "title": "Uniquement pour le film",
+        "body": "La photo sert à créer son film et n’entraîne aucun modèle d’IA."
+      },
+      {
+        "title": "Jamais vendue",
+        "body": "Seuls les services qui aident à réaliser le film la traitent."
+      },
+      {
+        "title": "Puis supprimée",
+        "body": "La photo d’origine est supprimée 7 jours après la livraison, ou avant sur demande."
+      }
+    ]
+  },
+  "guarantee": {
+    "title": "Garantie satisfaction de 30 jours",
+    "body": "Si le film ne plaît pas à votre enfant ou présente un défaut visible, demandez un remboursement dans les 30 jours suivant la livraison. Cela s’ajoute à vos droits légaux."
+  },
+  "faq": {
+    "eyebrow": "FAQ",
+    "title": "Les questions des parents.",
+    "items": [
+      {
+        "q": "Le héros ressemblera-t-il vraiment à mon enfant ?",
+        "a": "Nous créons le héros d’après sa photo et vous le voyez dans le film avant de payer. Si la ressemblance, les cheveux ou le teint ne vont pas, demandez une correction."
+      },
+      {
+        "q": "Faut-il payer avant de voir quoi que ce soit ?",
+        "a": "Non. Vous voyez d’abord un aperçu et ne payez que s’il vous plaît."
+      },
+      {
+        "q": "Quelle photo choisir ?",
+        "a": "Une photo nette, de face et bien éclairée, avec seulement son visage et sans lunettes de soleil."
+      },
+      {
+        "q": "La photo de mon enfant est-elle en sécurité ?",
+        "a": "Elle sert uniquement au film, n’est jamais vendue et est supprimée 7 jours après la livraison. Vous pouvez demander sa suppression avant."
+      },
+      {
+        "q": "Quand recevrons-nous le film ?",
+        "a": "Le délai de livraison prévu est indiqué avant le paiement."
+      },
+      {
+        "q": "Comment le regarder ? Sur la télé aussi ?",
+        "a": "Vous recevez un fichier vidéo lisible sur téléphone, tablette, ordinateur et télé."
+      },
+      {
+        "q": "Puis-je l’offrir ?",
+        "a": "Oui. Envoyez le fichier à la famille ou gardez-le pour le grand jour."
+      },
+      {
+        "q": "Pour quel âge ?",
+        "a": "Les aventures sont écrites pour les enfants de 1 à 10 ans."
+      }
+    ]
+  },
+  "footer": {
+    "tagline": "Des dessins animés personnalisés dont votre enfant est le héros.",
+    "shop": "Boutique",
+    "all": "Toutes les aventures",
+    "gift": "Offrir un film",
+    "help": "Aide",
+    "contact": "Contact",
+    "delete": "Demander la suppression de la photo",
+    "question": "Une question sur l’aventure de votre enfant ?",
+    "questionBody": "Nous vous aidons à choisir une histoire, ouvrir le film ou demander une correction."
+  }
+}
